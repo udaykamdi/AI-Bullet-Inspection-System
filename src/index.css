@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+/* Custom green shadow effect for cards */
+.green-shadow {
+  box-shadow: 0 10px 40px -10px rgba(22, 163, 74, 0.3),
+              0 0 20px rgba(22, 163, 74, 0.1);
+}
+
+.green-shadow-lg {
+  box-shadow: 0 20px 60px -15px rgba(22, 163, 74, 0.4),
+              0 0 30px rgba(22, 163, 74, 0.15);
+}
+
+.red-shadow {
+  box-shadow: 0 10px 40px -10px rgba(239, 68, 68, 0.3),
+              0 0 20px rgba(239, 68, 68, 0.1);
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.3s ease-out;
+}
+
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes slideFadeIn {
+  0% {
+    transform: translateX(40px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideFadeIn {
+  animation: slideFadeIn 0.4s ease-out forwards;
+}
